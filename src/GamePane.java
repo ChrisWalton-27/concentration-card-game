@@ -63,7 +63,7 @@ public class GamePane extends BorderPane {
 
     private void setupStatusPane() {
         statusPane = new HBox(20);
-        turnsLabel = new Label("Turns: 0");
+        turnsLabel = new Label("Turn: 0");
         timerLabel = new Label("Time: 0s");
         statusPane.getChildren().addAll(turnsLabel, timerLabel);
     }

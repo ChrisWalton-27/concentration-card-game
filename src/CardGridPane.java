@@ -1,3 +1,12 @@
+/*
+Christopher Walton
+Doctor Kelvin Bryant
+COMP 167.001
+
+This class handles the grid placement of each card using a Double Array of Cards,
+and manages the placement of the card images.
+ */
+
 import javafx.scene.layout.GridPane;
 import java.util.ArrayList;
 import java.util.Collections;

@@ -1,3 +1,11 @@
+/*
+Christopher Walton
+Doctor Kelvin Bryant
+COMP 167.001
+
+Handles the logic of the game, like the levels, exiting of the game, and
+the clicking of the cards.
+ */
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.control.Button;

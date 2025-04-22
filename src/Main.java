@@ -1,3 +1,11 @@
+/*
+Christopher Walton
+Doctor Kelvin Bryant
+COMP 167.001
+
+This class launches the JavaFX application, using
+Application, Stage, and GamePane to create the window for the card game.
+*/
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.stage.Stage;

@@ -1,3 +1,11 @@
+/*
+Christopher Walton
+Doctor Kelvin Bryant
+COMP 167.001
+
+The card class represents one card in the game. It has three states:
+flipped, matched, and position
+*/
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.StackPane;

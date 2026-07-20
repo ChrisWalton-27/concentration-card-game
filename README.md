@@ -1,5 +1,5 @@
 # Concentration Card Game
-
+![Concentration Game Demo](Concentration%20Game.gif)
 A JavaFX implementation of the classic card-matching memory game with a configurable grid size and image-based cards.
 
 ## Gameplay
